@@ -1,7 +1,5 @@
 # 📓 InkNotes — Your Study Companion
 
-A beautiful, offline-first study notes app with a noir aesthetic. No sign-up, no backend, no internet required. Just open `index.html` and start writing.
-
 ---
 
 ## ✦ Features
